@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://github.com/halilozel1903/WireLens/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/WireLens/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://jitpack.io/#halilozel1903/WireLens"><img src="https://jitpack.io/v/halilozel1903/WireLens.svg" alt="JitPack"></a>
-  <img src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.4">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.09-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.5">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.12-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
   <img src="https://img.shields.io/badge/OkHttp-5.5-3E4348?logo=square&logoColor=white" alt="OkHttp 5.5">
   <img src="https://img.shields.io/badge/minSdk-24-3DDC84?logo=android&logoColor=white" alt="minSdk 24">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
@@ -64,9 +64,9 @@ Then the dependency:
 
 ```kotlin
 dependencies {
-    implementation("com.github.halilozel1903.WireLens:wirelens:1.0.0")
+    implementation("com.github.halilozel1903.WireLens:wirelens:1.1.0")
     // Only the interceptor and the logic, without any UI (plain JVM):
-    // implementation("com.github.halilozel1903.WireLens:wirelens-core:1.0.0")
+    // implementation("com.github.halilozel1903.WireLens:wirelens-core:1.1.0")
 }
 ```
 
@@ -205,9 +205,9 @@ adb shell am start -n io.github.halilozel1903.wirelens.sample/.MainActivity --es
 
 ## Requirements
 
-- minSdk 24, compileSdk 37
+- minSdk 24, compileSdk 37.2
 - OkHttp 5 (the interceptor is written against the OkHttp 5 API)
-- Kotlin 2.4 · AGP 9.4 · Gradle 9.6 · Jetpack Compose BOM 2026.09 · Material 3
+- Kotlin 2.5 · AGP 9.5 · Gradle 9.9 · Jetpack Compose BOM 2026.12 · Material 3
 
 ## Contributing
 
